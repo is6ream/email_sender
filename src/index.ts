@@ -1,1 +1,1 @@
-console.log("Дамир пердун");
+console.log("Email sender script started");
